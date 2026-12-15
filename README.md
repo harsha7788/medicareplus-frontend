@@ -1,21 +1,28 @@
-# MediCare Plus – Frontend (React + Vite)
+# MediCare Plus – Online Pharmacy (Frontend)
 
-Frontend for the Spring Boot + MySQL backend.
+React web app for an online pharmacy: browse medicines, add to cart, order, pay online, upload prescriptions and chat with a doctor.
 
-## Run
-1. Start MySQL and the Spring Boot backend (port **5000**).
-2. In this folder:
-   ```bash
-   npm install
-   npm run dev
-   ```
-3. Open http://localhost:5173  (the port must stay 5173 – your backend's CORS allows only that).
+**Live demo:** https://medicareplus-frontend.vercel.app
 
-Backend URL is set in `.env` (`VITE_API_URL=http://localhost:5000`).
+**Backend code:** https://github.com/harsha7788/medicareplus-backend
 
-## Pages
-Home · Medicines (search / filter / sort) · Medicine detail · Cart · Checkout (address, prescription upload, online/COD) ·
-My Orders (tracker, cancel, pay now, view prescription) · Consult Doctor + chat · Login / Register ·
-Admin (orders: advance status; medicines: add, edit price/stock) · floating AI assistant.
+> The backend runs on a free plan, so the first load after a period of inactivity can take about a minute.
 
-Admin login = the `app.admin.email` / `app.admin.password` from your application.properties.
+## Tech stack
+- React 18, Vite, React Router
+- Plain CSS, responsive layout
+- Deployed on Vercel
+
+## Features
+- Signup and login
+- Medicine search and catalogue, with an Rx badge for prescription medicines
+- Cart and checkout with Cash on Delivery or online payment
+- Order tracking from Placed to Delivered
+- Admin dashboard: manage orders and medicine stock
+- Doctor consultation chat and a medicine assistant
+
+## Run locally
+1. Install Node.js.
+2. Run `npm install`.
+3. Run `npm run dev`. The app opens at http://localhost:5173.
+4. The backend must be running. By default the app calls `http://localhost:5000`. To use another backend, set `VITE_API_URL`.
